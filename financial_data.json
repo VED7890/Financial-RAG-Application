@@ -1,0 +1,37 @@
+{
+    "company": "Amazon",
+    "ticker": "AMZN",
+    "fiscal_year": 2023,
+    "financials": [
+        {
+            "metric": "Total Revenue",
+            "value": 574785000000,
+            "unit": "USD"
+        },
+        {
+            "metric": "Net Income",
+            "value": 30425000000,
+            "unit": "USD"
+        },
+        {
+            "metric": "Operating Income",
+            "value": 36852000000,
+            "unit": "USD"
+        },
+        {
+            "metric": "Total Assets",
+            "value": 527854000000,
+            "unit": "USD"
+        },
+        {
+            "metric": "AWS Revenue",
+            "value": 90757000000,
+            "unit": "USD"
+        }
+    ],
+    "metadata": {
+        "source": "10-K Annual Report",
+        "filed_date": "2024-02-01",
+        "period_end": "2023-12-31"
+    }
+}

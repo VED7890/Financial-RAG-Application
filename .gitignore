@@ -1,0 +1,51 @@
+# ==== Python ====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ==== AI Service ====
+chroma_financial_db/
+debug_logs/
+*.log
+
+# ==== Node.js / Frontend ====
+node_modules/
+dist/
+.cache/
+
+# ==== Java / Maven ====
+target/
+*.class
+*.jar
+*.war
+*.ear
+.mvn/wrapper/maven-wrapper.jar
+
+# ==== IDE ====
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+*.swp
+*.swo
+
+# ==== OS ====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==== Environment / Secrets ====
+.env
+*.env.local
+
+# ==== Data ====
+data/

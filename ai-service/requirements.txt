@@ -1,0 +1,30 @@
+# Core
+python-dotenv
+pydantic
+typing-extensions
+fastapi
+uvicorn[standard]
+
+# LangChain ecosystem
+langchain
+langchain-community
+langchain-core
+langchain-openai
+
+# Document processing
+pymupdf
+
+# Text splitting
+langchain-text-splitters
+
+# Vector stores & embeddings
+langchain-chroma
+chromadb
+sentence-transformers
+langchain-huggingface
+
+# NLP & ranking
+rank_bm25
+
+# Utilities
+nest_asyncio
